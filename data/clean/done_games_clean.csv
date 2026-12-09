@@ -1,0 +1,39 @@
+slot_type,slot_number,game_key,game_name,series,developer,genre,release_date_approx,personal_rating,completed,hours_played,date_played,play_month
+Week,1,art of rally,art of rally,,Funselektor Labs,Racing,2020-09-01,70.0,False,6.0,2023-12-01,2023-12-01
+Week,2,dnf duel,dnf duel,DNF,Arc System Works,Fighting,2022-06-01,65.0,False,5.0,2023-12-01,2023-12-01
+Week,3,wildcat gun machine,wildcat gun machine,,Chunkybox Games,Twin-Stick Shooter,2022-05-01,60.0,False,5.0,2023-12-01,2023-12-01
+Week,4,surviving the aftermath,surviving the aftermath,Surviving,Iceflake Studios,City-Building / Survival,2021-11-01,85.0,False,11.0,2024-01-01,2024-01-01
+Week,5,severed steel,severed steel,,Greylock Studio,FPS / Action,2021-09-01,85.0,True,15.0,2024-02-01,2024-02-01
+Week,6,gamedec,gamedec,Gamedec,Anshar Studios,RPG / Isometric,2021-09-01,65.0,False,3.0,2024-02-01,2024-02-01
+Month,1,just cause 3,just cause 3,Just Cause,Avalanche Studios,Action / Open World,2015-12-01,75.0,True,25.0,2024-03-01,2024-03-01
+Month,2,bioshock,bioshock,BioShock,2K Boston,FPS / Immersive Sim,2007-08-01,75.0,True,17.0,2024-04-01,2024-04-01
+Month,3,need for speed heat,need for smeed heat,Need for Speed,Ghost Games,Racing,2019-11-01,85.0,False,10.0,2024-05-01,2024-05-01
+Month,4,sleeping dogs,Sleeping dogs,,United Front Games,Action / Open World,2012-08-01,77.0,True,12.0,2024-07-01,2024-07-01
+Week,7,darkwood,darkwood,,Acid Wizard Studio,Survival Horror,2017-08-01,,False,0.5,2024-09-01,2024-09-01
+Week,8,20 minutes till dawn,20 Minutes Till Dawn,,flanne,Roguelike / Shooter,2022-06-01,74.0,False,15.0,2024-10-01,2024-10-01
+Week,9,tropico 4,Tropico 4,Tropico,Haemimont Games,City-Building / Strategy,2011-08-01,74.0,False,15.0,2024-11-01,2024-11-01
+Week,10,metro last light,metro last light,Metro,4A Games,FPS / Survival,2013-05-01,85.0,False,14.0,2024-12-01,2024-12-01
+Month,5,watch dogs 1,watch dogs 1,Watch Dogs,Ubisoft Montreal,Action / Open World,2014-05-01,78.0,True,25.0,2025-01-01,2025-01-01
+Month,6,nier automata,Nier automata,NieR,PlatinumGames,Action RPG,2017-02-01,80.0,True,45.0,2025-02-01,2025-02-01
+Month,7,grand theft auto vice city,GTA VC,Grand Theft Auto,Rockstar North,Action / Open World,2002-10-01,77.0,True,15.0,2025-03-01,2025-03-01
+Week,11,katana zero,Katana zero,,Askiisoft,Action / Platformer,2019-04-01,75.0,True,7.0,2025-05-01,2025-05-01
+Week,12,assassin's creed 1,AC1,Assassin's Creed,Ubisoft Montreal,Action / Stealth,2007-11-01,68.0,True,14.0,2025-06-01,2025-06-01
+Month,8,hollow knight,Hollow knight,Hollow Knight,Team Cherry,Metroidvania,2017-02-01,80.0,True,45.0,2025-07-01,2025-07-01
+Month,9,metal gear solid,Metal gear solid,Metal Gear,Konami,Stealth / Action,1998-09-01,80.0,True,11.0,2025-08-01,2025-08-01
+Month,10,batman arkham asylum,Batman arkham asylum,Batman: Arkham,Rocksteady Studios,Action / Adventure,2009-08-01,82.0,True,14.0,2025-09-01,2025-09-01
+Week,14,catherine,Catherine,Catherine,Atlus,Puzzle / Adventure,2011-02-01,75.0,True,14.0,2025-10-01,2025-10-01
+Week,13,youtubers life,Youtubers life,Youtubers Life,U-Play Online,Simulation,2016-10-01,65.0,True,10.0,2025-10-01,2025-10-01
+Week,15,coffee talk,Coffee talk,Coffee Talk,Toge Productions,Visual Novel,2020-01-01,80.0,True,8.0,2025-11-01,2025-11-01
+Month,11,persona 4,Persona 4,Persona,Atlus,JRPG,2008-07-01,85.0,True,110.0,2025-12-01,2025-12-01
+Week,16,assassin's creed 2,Assassin's Creed 2,Assassin's Creed,Ubisoft Montreal,Action / Open World,2009-11-01,82.0,True,24.0,2025-12-01,2025-12-01
+Week,17,unpacking,Unpacking,,Humble Studios,Puzzle,2020-01-01,80.0,True,10.0,2025-12-27,2025-12-01
+Month,12,alien isolation,Alien Isolation,Alien,Sega,Survival Horror,2014-10-06,76.0,True,23.0,2026-02-01,2026-02-01
+Week,18,hotline miami,Hotline Miami,Hotline Miami,Devolver Digital,Action,2012-10-23,75.0,True,10.0,2026-02-20,2026-02-01
+Month,13,metal gear solid 2 substance,metal gear solid 2 substance,Metal Gear Solid,Konami Computer Entertainment Japan,Stealth,2002-11-12,76.0,True,18.0,2026-06-07,2026-06-01
+Month,14,warcraft 3,Warcraft 3,Warcraft,Blizzard entertainlent,Strategy,2002-07-01,,False,1.0,2026-06-08,2026-06-01
+Month,15,need for speed most wanted,Need For Speed Most Wanted 2005,Need For Speed,Electronic Arts,Racing,2005-11-01,,False,6.0,2026-06-09,2026-06-01
+Month,16,dave the diver,Dave the Diver,,,,2024-07-16,,False,3.0,2026-06-09,2026-06-01
+Month,17,far cry 3,Far Cry 3,Far Cry,Ubisoft Montreal,FPS / Survival,2013-03-03,,False,1.0,2026-08-01,2026-08-01
+Month,18,yakuza 0,Yakuza 0,Yakuza / Like a Dragon,RGG Studio,Action-Adventure / Beat 'em Up,2017-01-24,,False,30.0,2026-08-11,2026-08-01
+Month,19,hollow knight: silksong,Hollow Knight( Sliksong,Hollow Knight,Team Cherry,Action / Adventure / Indie / Metroidvania,2025-09-04,,False,6.0,2026-08-27,2026-08-01
+Month,20,rimworld,Rimworld,,Ludeon Studios,Indie / Simulation / Strategy / Colony Sim,2018-10-17,,False,6.0,2026-08-30,2026-08-01
