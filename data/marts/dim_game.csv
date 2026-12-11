@@ -1,0 +1,257 @@
+game_id,game_key,game_name,release_date,series_id,developer_id,publisher_id,category_id
+1,disco elysium the final cut,Disco Elysium The Final Cut,2021-03-30,28,199,145,3
+2,grand theft auto 5,Grand Theft Auto 5,2013-09-17,41,152,103,3
+3,half life 1,Half life 1,1998-11-19,44,191,139,3
+4,resident evil,Resident Evil,1996-03-22,68,29,24,1
+5,resident evil 4,Resident Evil 4,2005-01-11,68,30,24,3
+6,yakuza 0,Yakuza 0,2017-01-24,93,155,105,5
+7,civ,Civ,1991-09-30,18,109,78,3
+8,devil may cry 1,Devil May Cry 1,2001-08-23,27,30,24,1
+9,need for speed most wanted,Need for Speed Most Wanted,2005-11-15,58,44,39,3
+10,skyrim,Skyrim,2011-11-11,80,16,16,3
+11,grand theft auto san andreas,Grand Theft Auto San Andreas,2004-10-26,41,152,103,4
+12,age of empires,Age of Empires,1997-10-15,2,51,79,4
+13,balatro,Balatro,2024-02-20,,94,94,5
+14,final fantasy vii,Final Fantasy VII,1997-01-31,39,161,113,1
+15,baldurs gate 1,Baldurs gate 1,1998-12-21,9,18,55,3
+16,chrono trigger,Chrono Trigger,2008-11-25,17,161,113,1
+17,dishonored,Dishonored,2012-10-09,29,10,16,3
+18,mass effect,Mass effect,2007-11-20,52,18,80,3
+19,trails in the sky 1st chapter,Trails in the Sky 1st Chapter,2004-06-24,85,125,88,5
+20,bayonetta,Bayonetta,2009-10-29,13,136,105,3
+21,dave the diver,Dave the Diver,2023-06-28,,100,74,1
+22,deus ex 1,Deus Ex 1,2000-06-23,26,79,37,1
+23,portal,Portal,2007-10-10,66,191,139,3
+24,total war,Total War,2000-06-21,83,38,39,1
+25,xenoblade chronicles,Xenoblade Chronicles,2010-06-10,92,112,89,1
+26,dead cells,Dead Cells,2018-08-07,,114,81,3
+27,fallout,Fallout,1997-10-10,35,78,55,3
+28,omori,Omori,2020-12-25,,131,91,3
+29,transistor,Transistor,2014-05-20,,170,123,1
+30,far cry 3,Far Cry 3,2012-11-29,37,187,137,3
+31,little witch in the woods,Little Witch in the Woods,2022-10-27,,169,85,5
+32,animal crossing,Animal crossing,2001-09-14,6,127,89,3
+33,bully,Bully,2006-10-17,,153,103,4
+34,divinity original sin,Divinity Original Sin,2014-06-30,30,88,65,1
+35,europa universalis,Europa universalis,2000-08-13,33,135,92,3
+36,guilty gear strive,Guilty Gear Strive,2021-06-11,42,9,9,1
+37,hi-fi rush,Hi-Fi Rush,2023-01-25,,172,16,1
+38,inscryption,Inscryption,2021-10-19,,40,35,1
+39,metal gear solid 2 substance,metal gear solid 2 substance,2002-11-12,54,85,63,3
+40,silent hill,Silent hill,1999-02-23,71,86,63,3
+41,battlefield,Battlefield,2002-09-10,12,39,39,3
+42,hotline miami,hotline miami,2012-10-23,46,41,35,3
+43,kingdom hearts,Kingdom Hearts,2002-09-17,48,161,113,1
+44,schedule i,Schedule I,2024-03-25,,171,125,5
+45,fantasy life i: the girl who steals time,FANTASY LIFE i: The Girl Who Steals Time,2024-03-20,36,90,67,5
+46,faster than light,faster than light,2012-09-14,,168,121,3
+47,frostpunk,Frostpunk,2018-04-24,,1,1,3
+48,soma,Soma,2015-09-22,,59,45,3
+49,two point hospital/campus,Two Point Hospital/Campus,2018-08-30,87,185,105,1
+50,alan wake,Alan Wake,2010-05-14,3,150,80,1
+51,alien isolation,Alien Isolation,2014-10-06,4,38,105,3
+52,amnesia the bunker,Amnesia the bunker,2023-06-06,5,59,45,3
+53,anno 1800,Anno 1800,2019-04-16,7,22,137,1
+54,anno 2700,Anno 2700,1998-10-26,7,105,122,3
+55,danganronpa,Danganronpa,2010-11-25,23,160,112,1
+56,hitman blood money,Hitman Blood Money,2006-05-30,45,72,37,4
+57,metro last light,metro last light,2013-05-14,56,5,34,2
+58,signalis,Signalis,2022-10-27,,204,52,3
+59,trackmania turbo,Trackmania Turbo,2016-03-24,84,117,137,4
+60,watch dogs 2,Watch dogs 2,2016-11-15,91,187,137,3
+61,bordernalds,Bordernalds,2009-10-20,15,63,2,3
+62,kemono teatime,Kemono Teatime,2024-04-14,,166,119,5
+63,mirror's edge,Mirror's Edge,2008-11-11,,39,39,1
+64,pokémon firered,Pokémon FireRed,2004-09-07,65,62,89,1
+65,saints row 2,Saints Row 2,2008-10-14,70,192,124,1
+66,story of seasons,Story of Seasons,2015-03-26,75,103,84,1
+67,c&c: red alert 3,C&C: Red Alert 3,2008-10-28,19,46,39,1
+68,far cry 4,Far Cry 4,2014-11-18,37,187,137,1
+69,maid cafe on electric street,Maid Cafe on Electric Street,2024-02-22,,49,38,5
+70,mario party,Mario Party,1999-02-08,51,127,89,3
+71,nukitashi 2,NUKITASHI 2,2024-03-28,,130,118,5
+72,vampire the masquerade bloodlines,Vampire the masquerade bloodlines,2004-11-16,88,184,6,3
+73,don't starve,Don't Starve,2013-04-23,,84,61,1
+74,final fantasy,Final Fantasy,2002-04-03,39,161,113,1
+75,potion craft alchemist simulator,potion craft alchemist simulator,2022-09-22,,124,149,3
+76,tropico 6,Tropico 6,2019-03-29,86,91,59,4
+77,dead or alive,Dead or Alive,1996-10-01,24,175,131,1
+78,mouthwashing,Mouthwashing,2023-08-17,,196,30,1
+79,darkwood,darkwood,2017-08-17,,7,31,2
+80,hookah haze,Hookah Haze,2024-01-18,,35,27,5
+81,crime scene cleaner,Crime Scene Cleaner,2024-08-14,,141,98,1
+82,spec ops the line,Spec ops the line,2012-06-26,,198,2,3
+83,atomic heart,Atomic Heart,2023-02-21,,115,44,1
+84,lip trip,Lip Trip,2010-01-01,,118,83,1
+85,the crew,The crew,2014-12-02,79,82,137,3
+86,huniepop,Huniepop,2015-01-30,,71,147,1
+87,rule of rose,Rule of rose,2006-01-19,,143,5,3
+88,drakengaurd,Drakengaurd,2003-09-11,31,201,113,1
+89,motorslice,MOTORSLICE,,,60,46,5
+90,lethal company,Lethal Company,2023-10-23,,200,146,5
+91,mario galaxy,Mario galaxy,2007-11-01,77,127,89,3
+92,tony hawk's pro skater 3,Tony Hawk's Pro Skater 3,2001-10-31,82,123,6,1
+93,portal 2,Portal 2,2011-04-19,66,191,139,5
+94,celeste,Celeste,2018-01-25,,101,76,1
+95,content warning,Content Warning,2024-04-01,,87,64,5
+96,gears of war,Gears of War,2006-11-07,40,53,80,1
+97,hades ii,Hades II,2024-05-06,43,170,123,5
+98,dwarf fortress,Dwarf Fortress,2006-08-08,,15,15,1
+99,hades,Hades,2020-09-17,,170,123,1
+100,metaphor: refantazio,Metaphor: ReFantazio,2024-10-11,,167,11,5
+101,persona 5,Persona 5,2016-09-15,63,12,11,1
+102,undertale,Undertale,2015-09-15,,180,133,4
+103,starcraft,Starcraft,1998-03-31,74,20,20,1
+104,crusader kings,Crusader Kings,2004-04-01,20,135,92,1
+105,inside,Inside,2016-06-29,,137,93,1
+106,clair obscur: expedition 33,Clair Obscur: Expedition 33,2025-06-01,,75,53,5
+107,factorio,factorio,2020-08-14,,197,143,3
+108,fields of mistria,Fields of Mistria,2024-08-05,,116,82,5
+109,hollow knight: silksong,Hollow Knight: Silksong,2025-10-01,,173,127,5
+110,persona 4,Persona 4,2008-07-10,63,12,11,2
+111,assassin's creed brotherhood,Assassin's Creed Brotherhood,2010-11-16,8,187,137,5
+112,bastion,Bastion,2011-07-20,,170,141,5
+113,deltarune,DELTARUNE,2018-10-31,25,180,133,5
+114,stardew valley,Stardew Valley,2016-02-26,,37,29,4
+115,baba is you,Baba Is You,2019-03-13,,69,50,1
+116,cuphead,cuphead,2017-09-29,,165,117,3
+117,detroit: become human,Detroit: Become Human,2018-05-25,,144,110,5
+118,mass effect legendary edition,Mass Effect Legendary Edition,2021-05-14,52,18,39,5
+119,nioh,Nioh,2017-02-07,61,175,62,1
+120,pizza tower,Pizza Tower,2023-01-26,,182,135,5
+121,project zomboid,Project Zomboid,2013-11-08,,178,132,5
+122,vampire survivors,Vampire Survivors,2021-12-17,,97,71,5
+123,batman arkham knight,Batman Arkham knight,2015-06-23,10,154,140,1
+124,noita,Noita,2020-10-15,,128,90,5
+125,persona 5 royal,Persona 5 Royal,2020-03-31,63,12,11,5
+126,plants vs zombies,Plants vs Zombies,2009-05-05,64,140,97,1
+127,rimworld,rimworld,2018-10-17,,99,73,3
+128,risk of rain 2,Risk of Rain 2,2020-08-11,,70,48,5
+129,rocket league,Rocket League,2015-07-07,,142,99,4
+130,the binding of isaac: rebirth,The Binding of Isaac: Rebirth,2014-11-04,,48,87,5
+131,yakuza: like a dragon,Yakuza: Like a Dragon,2020-11-10,93,155,105,5
+132,ace attorney 1,Ace Attorney 1,2001-10-12,1,29,24,4
+133,cyberpunk 2077,Cyberpunk 2077,2020-12-10,21,28,23,4
+134,grand theft auto liberty city,Grand Theft Auto Liberty City,1997-10-24,41,152,103,4
+135,lies of p,Lies of P,2023-09-19,,122,85,5
+136,luigi's mansion,Luigi's mansion,2001-09-14,49,127,89,3
+137,persona 3 reload,Persona 3 Reload,2024-02-02,63,133,105,5
+138,the sims 3,The Sims 3,2009-06-02,81,107,39,4
+139,ultimate chicken horse,Ultimate Chicken Horse,2016-09-13,,33,26,5
+140,worldbox - god simulator,WorldBox - God Simulator,2021-12-02,,106,77,5
+141,coral island,Coral Island,2023-10-25,,162,114,5
+142,hitman 2016,Hitman 2016,2016-03-11,45,72,113,1
+143,lossless scaling,Lossless Scaling,2024-04-05,,17,17,5
+144,osu!,Osu!,2016-09-16,,203,148,4
+145,outer wilds,Outer Wilds,2019-05-28,,110,7,1
+146,silent hill f,SILENT HILL f,2025-06-01,71,121,63,5
+147,enter the gungeon,enter the gungeon,2016-04-05,,42,35,3
+148,heavenly bodies,Heavenly Bodies,2021-09-15,,4,3,5
+149,the forest,The Forest,2018-04-30,,50,40,5
+150,cult of the lamb,Cult of the Lamb,2022-08-11,,104,35,5
+151,gris,Gris,2018-12-13,,129,35,1
+152,mini motorways,Mini Motorways,2021-07-20,,139,96,4
+153,need for speed shift,Need For Speed Shift,2009-09-15,58,158,39,1
+154,plateup!,PlateUp!,2022-08-04,,81,144,5
+155,plentiful,Plentiful,2024-02-08,,164,116,5
+156,stray,Stray,2022-07-19,,23,7,1
+157,terraria,terraria,2011-05-16,,146,100,3
+158,vacation cafe simulator,Vacation Cafe Simulator,2023-06-23,,174,128,5
+159,ben and ed,Ben and Ed,2008-09-15,,14,14,5
+160,blue prince,Blue Prince,2024-02-03,,76,54,5
+161,cage of roses,Cage of Roses,2024-03-14,,202,120,5
+162,ender lilies,Ender Lilies,2021-06-21,,92,18,1
+163,keylocker | turn based cyberpunk action,Keylocker | Turn Based Cyberpunk Action,2024-09-18,,113,106,5
+164,party animals,Party Animals,2020-12-17,,147,111,5
+165,prey (2017),Prey (2017),2017-05-05,67,10,16,1
+166,reverse: 1999,Reverse: 1999,2023-10-26,69,24,21,4
+167,skullgirls,Skullgirls,2012-04-10,73,151,12,1
+168,stronghold crusader,stronghold Crusader,2002-09-22,76,55,126,3
+169,the sims 2,The Sims 2,2005-03-17,81,107,39,4
+170,spirit city: lofi sessions,Spirit City: Lofi Sessions,2023-10-12,,93,68,5
+171,abandoned archive,Abandoned Archive,2024-01-12,,149,102,5
+172,date everything!,Date Everything!,2024-01-05,,96,70,5
+173,dnf duel,dnf duel,2022-06-28,22,9,86,2
+174,dweller's empty path,Dweller's Empty Path,2020-08-17,,177,147,1
+175,fall guys,Fall Guys,2020-08-04,,108,35,4
+176,hitman contracts,Hitman Contracts,2004-04-20,45,72,37,4
+177,peggle,Peggle,2007-02-27,,140,97,1
+178,pro evolution soccer 2020,Pro Evolution Soccer 2020,2019-09-10,94,134,63,4
+179,shadow of war,Shadow of War,2017-10-10,57,111,140,1
+180,whisper of the house,Whisper of the House,2024-05-18,,95,69,5
+181,art of rally,art of rally,2020-09-23,,61,47,2
+182,cdda (cataclysm: dda),CDDA (Cataclysm: DDA),2013-03-31,,34,147,1
+183,circuit superstars,Circuit Superstars,2021-10-12,,132,113,1
+184,fifa 2020,FIFA 2020,2019-09-27,34,47,39,4
+185,long gone days,Long Gone Days,2023-10-10,,179,106,5
+186,metro exodus,Metro Exodus,2019-02-15,56,5,34,5
+187,peglin,Peglin,2022-10-03,,148,101,4
+188,rematch,REMATCH,2023-10-18,,190,138,5
+189,saeko: giantess dating sim,SAEKO: Giantess Dating Sim,2024-04-06,,66,49,5
+190,toem,Toem,2021-09-17,,159,109,1
+191,wedding witch,Wedding Witch,2024-02-14,,102,75,5
+192,atrio: dark world,Atrio: Dark World,2023-10-04,,80,56,1
+193,call of duty modern warfare 3,Call of Duty Modern Warfare 3,2011-11-08,16,77,6,4
+194,command & conquer: kane's wrath,Command & Conquer: Kane's Wrath,2008-03-27,19,46,39,1
+195,gamedec,gamedec,2021-09-16,,8,8,2
+196,kafein,Kafein,2024-03-03,,36,28,5
+197,manic mechanics,Manic Mechanics,2023-07-13,,6,4,5
+198,nunholy,Nunholy,2024-05-30,,31,25,5
+199,overcooked gourmet edition,overcooked gourmet edition,2011-11-15,62,65,130,3
+200,paper lily,Paper Lily,2023-09-01,,89,147,1
+201,tainted grail,Tainted Grail,2021-03-25,,145,13,1
+202,tropico 4,Tropico 4,2011-08-26,86,68,59,2
+203,warhammer 40k mechanicus,Warhammer 40k Mechanicus,2018-11-15,90,27,60,4
+204,friday night funkin,Friday Night Funkin,2020-11-01,,126,147,4
+205,zuma,Zuma,2000-08-12,,140,97,1
+206,surviving the aftermath,surviving the aftermath,2021-10-22,78,73,92,2
+207,amagami,Amagami,2009-03-19,,52,58,1
+208,fancy pants,Fancy Pants,2007-02-27,,25,10,1
+209,mind scanners,Mind Scanners,2020-05-07,,26,22,4
+210,neighbours from hell,Neighbours from Hell,2003-06-20,59,83,57,1
+211,nikke: goddess of victory,Nikke: Goddess of Victory,2022-11-04,,156,66,1
+212,rise of civilizations,Rise of Civilizations,1995-01-01,,74,108,4
+213,wildcat gun machine,wildcat gun machine,2022-05-04,,32,33,2
+214,batman: arkham origins,Batman: Arkham Origins,2013-10-25,11,193,141,5
+215,resonance of fate,Resonance of Fate,2010-01-28,,183,105,1
+216,banished,Banished,2014-02-18,,157,107,1
+217,fate (2004),Fate (2004),2004-01-01,38,194,142,1
+218,hitman codename 47,Hitman Codename 47,2000-11-19,45,72,37,4
+219,metal slug 4,metal slug 4,2002-04-15,55,119,104,3
+220,need for speed heat,need for speed heat,2019-11-08,58,64,39,2
+221,papa louie,Papa Louie,2006-01-01,,57,43,1
+222,the coffin of andy and leyley,The Coffin of Andy and Leyley,2023-10-13,,120,147,1
+223,party panic,Party Panic,2017-08-07,,54,42,4
+224,the sims 4,The Sims 4,2014-09-02,81,107,39,4
+225,palworld,Palworld,2024-01-19,,138,95,5
+226,simcity,SimCity,2013-03-05,72,107,39,4
+227,need for speed street,Need for Speed Street,2017-02-28,58,45,39,1
+228,ufl,UFL,2024-09-12,,163,115,5
+229,katawa shoujo,katawa shoujo,2012-01-04,,58,147,3
+230,haunted chocolatier,Haunted Chocolatier,,,37,29,1
+231,mewgenics,Mewgenics,,,19,19,5
+232,bioshock,bioshock,2007-08-21,14,2,2,2
+233,grand theft auto vice city,Grand Theft Auto Vice City,2002-10-29,41,152,103,2
+234,metal gear solid,Metal gear solid,1998-09-03,53,85,63,2
+235,batman arkham asylum,Batman arkham asylum,2009-08-25,10,154,37,2
+236,nier automata,Nier automata,2017-03-07,60,136,113,2
+237,assassin's creed 2,Assassin's Creed 2,2009-11-17,8,187,137,2
+238,grand theft auto 4,Grand Theft Auto 4,2008-04-29,41,152,103,4
+239,hollow knight,Hollow knight,2017-02-24,,173,127,2
+240,"papers, please","Papers, Please",2013-08-08,,98,72,4
+241,driver san francisco,Driver San Francisco,2011-09-06,32,188,137,4
+242,katana zero,Katana zero,2019-04-18,,11,35,2
+243,unpacking,Unpacking,2021-11-02,,195,51,1
+244,catherine,Catherine,2011-07-26,,12,11,2
+245,20 minutes till dawn,20 Minutes Till Dawn,2022-06-08,,56,41,2
+246,assassin's creed 1,Assassin's Creed 1,2007-11-13,8,187,137,2
+247,severed steel,severed steel,2021-09-13,,67,32,2
+248,there is no game,There Is No Game,2015-12-14,,43,36,4
+249,sleeping dogs,Sleeping dogs,2012-08-13,,189,113,2
+250,doki doki literature club,Doki Doki Literature Club,2017-09-22,,176,129,4
+251,coffee talk,Coffee talk,2020-01-29,,181,134,2
+252,mafia ii,Mafia II,2010-01-26,50,3,2,4
+253,watch dogs 1,watch dogs 1,2014-05-27,91,187,137,2
+254,just cause 3,just cause 3,2015-12-01,47,13,113,2
+255,youtubers life,Youtubers life,2016-05-18,,186,136,2
+256,warcraft 3,Warcraft 3,2002-07-01,89,21,,

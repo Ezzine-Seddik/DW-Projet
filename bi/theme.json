@@ -1,0 +1,7 @@
+{
+  "name": "Game Dashboard",
+  "dataColors": ["#7C5CFF", "#2DD4BF", "#FB923C", "#F472B6", "#60A5FA", "#FACC15", "#A3E635", "#94A3B8"],
+  "background": "#1F2233",
+  "foreground": "#E5E7EB",
+  "tableAccent": "#7C5CFF"
+}
